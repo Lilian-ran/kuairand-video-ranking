@@ -1,0 +1,28 @@
+{
+  "frozen_at": "2026-10-29",
+  "purpose": "One-time V2 temporal evaluation after model selection",
+  "model": "din_parameter_matched",
+  "feature_set": "fine",
+  "absolute_duration": "exclude",
+  "hidden_size": 410,
+  "parameter_count": 734372,
+  "epochs": 2,
+  "negatives_per_query": 50,
+  "batch_size": 4096,
+  "learning_rate": 0.001,
+  "seeds": [42, 2026],
+  "training_candidates": {
+    "fit_end_date": 20220421,
+    "target_start_date": 20220422,
+    "target_end_date": 20220429,
+    "directory": "outputs/multichannel_validation_v2_fine"
+  },
+  "final_candidates": {
+    "fit_end_date": 20220429,
+    "target_start_date": 20220430,
+    "target_end_date": 20220508,
+    "top_k_per_route": 100,
+    "directory": "outputs/multichannel_final_v2_fine"
+  },
+  "guardrail": "Do not change architecture, features, hyperparameters or fusion after reading final metrics. This period was previously visible to V1 experiments but was not used to tune the V2 candidate-ranking pipeline."
+}
